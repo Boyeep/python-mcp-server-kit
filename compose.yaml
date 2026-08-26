@@ -1,0 +1,10 @@
+services:
+  mcp-server:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      MCP_ENVIRONMENT: development
+      MCP_AUTH_MODE: demo
+      MCP_ALLOWED_HOSTS: localhost,127.0.0.1
+

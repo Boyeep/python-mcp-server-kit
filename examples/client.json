@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "python-kit": {
+      "transport": "streamable-http",
+      "url": "http://127.0.0.1:8000/mcp",
+      "headers": {
+        "Authorization": "Bearer ${MCP_CLIENT_TOKEN}"
+      }
+    }
+  }
+}
+
